@@ -18,7 +18,11 @@ export function KpiCard({ label, value, sub, delay = 0, icon: Icon, visual }) {
           <p className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
             {label}
           </p>
-          <p className="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white tabular-nums transition-transform duration-300 group-hover:scale-[1.02]">
+          <p
+            className={`mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white tabular-nums ${
+              reduce ? '' : 'transition-transform duration-300 group-hover:scale-[1.02]'
+            }`}
+          >
             {value}
           </p>
           {sub ? (
@@ -40,7 +44,11 @@ export function KpiCard({ label, value, sub, delay = 0, icon: Icon, visual }) {
           <MetricVisual {...visual} />
         </div>
       ) : null}
-      <div className="pointer-events-none absolute -right-6 -bottom-6 h-24 w-24 rounded-full bg-gradient-to-br from-teal-500/10 to-cyan-500/10 transition-transform duration-500 group-hover:scale-110" />
+      <div
+        className={`pointer-events-none absolute -right-6 -bottom-6 h-24 w-24 rounded-full bg-gradient-to-br from-teal-500/10 to-cyan-500/10 ${
+          reduce ? '' : 'transition-transform duration-500 group-hover:scale-110'
+        }`}
+      />
     </>
   )
 

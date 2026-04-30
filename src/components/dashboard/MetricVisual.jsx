@@ -14,21 +14,39 @@ function normalizeSeries(values) {
 }
 
 function buildPath(values) {
-  const n = values?.length ? values : [2, 3, 2, 4, 3, 5]
-  const norm = normalizeSeries(n)
+  if (!values?.length) return ''
+  if (values.length === 1) {
+    const y = (H / 2).toFixed(1)
+    return `M ${PAD} ${y} L ${(W - PAD).toFixed(1)} ${y}`
+  }
+  const norm = normalizeSeries(values)
   const pts = norm.map((t, i) => {
     const x = PAD + (i / Math.max(norm.length - 1, 1)) * (W - PAD * 2)
     const y = PAD + (1 - t) * (H - PAD * 2)
     return [x, y]
   })
-  const d = pts.map(([x, y], i) => `${i === 0 ? 'M' : 'L'} ${x.toFixed(1)} ${y.toFixed(1)}`).join(' ')
-  return d
+  return pts.map(([x, y], i) => `${i === 0 ? 'M' : 'L'} ${x.toFixed(1)} ${y.toFixed(1)}`).join(' ')
 }
 
-/** Sparkline — trend / activity */
+function EmptyChartHint({ children }) {
+  return (
+    <div
+      className="flex h-9 max-w-[7.5rem] ml-auto w-full items-center justify-end text-right"
+      aria-hidden
+    >
+      <span className="text-[10px] leading-tight text-slate-400 dark:text-slate-500">{children}</span>
+    </div>
+  )
+}
+
+/** Sparkline — real series only (no placeholder data). */
 function Sparkline({ values, className = '' }) {
   const reduce = useReducedMotion()
   const d = useMemo(() => buildPath(values), [values])
+
+  if (!values?.length) {
+    return <EmptyChartHint>Add date column for trend</EmptyChartHint>
+  }
 
   return (
     <svg
@@ -51,14 +69,18 @@ function Sparkline({ values, className = '' }) {
   )
 }
 
-/** Micro column chart */
+/** Micro column chart — real values only. */
 function MicroBars({ values, className = '' }) {
   const reduce = useReducedMotion()
   const bars = useMemo(() => {
-    const v = values?.length ? values : [1, 1, 1, 1]
-    const max = Math.max(...v, 1)
-    return v.map((n) => Math.max(0.12, n / max))
+    if (!values?.length) return null
+    const max = Math.max(...values, 1)
+    return values.map((n) => Math.max(0.12, n / max))
   }, [values])
+
+  if (!bars) {
+    return <EmptyChartHint>No breakdown yet</EmptyChartHint>
+  }
 
   return (
     <div

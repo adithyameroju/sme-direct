@@ -44,9 +44,22 @@ export default function SheetLiveLogin() {
         method: 'POST',
         body: JSON.stringify({ username, password }),
       })
+      window.dispatchEvent(new Event('sme:session-changed'))
       navigate('/sheet-live/overview', { replace: true })
-    } catch {
-      setError('Invalid user ID or password.')
+    } catch (err) {
+      const msg = err?.message || ''
+      const isNetwork =
+        err?.name === 'TypeError' ||
+        /cannot reach|network|failed to fetch/i.test(msg)
+      if (isNetwork) {
+        setError(
+          'Cannot reach the sign-in API. From the project folder run npm start (or npm run dev:full), then open the exact URL Vite prints (e.g. http://localhost:5190). Use the same host every time (localhost or 127.0.0.1, not both).',
+        )
+      } else if (err?.status === 400 || err?.status === 401) {
+        setError('Invalid user ID or password.')
+      } else {
+        setError(msg || 'Sign-in failed. Try again.')
+      }
     } finally {
       setLoading(false)
     }

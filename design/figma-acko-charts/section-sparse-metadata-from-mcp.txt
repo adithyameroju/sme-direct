@@ -1,0 +1,542 @@
+<frame id="17085:178736" name="Area Chart" x="-17388.26953125" y="-2183" width="1536" height="6086">
+  <frame id="17085:178737" name="Container" x="0" y="0" width="1536" height="6086">
+    <instance id="17085:178738" name="_Docs / Header" x="0" y="128" width="1536" height="168" />
+    <frame id="17085:178739" name="Playground" x="0" y="360" width="1536" height="5410">
+      <frame id="17085:178740" name="Title" x="0" y="0" width="1536" height="28">
+        <frame id="17085:178741" name="Wrapper" x="128" y="0" width="1280" height="28">
+          <text id="17085:178742" name="Playground" x="16" y="0" width="1248" height="28" />
+        </frame>
+      </frame>
+      <frame id="17085:178743" name="Preview" x="0" y="44" width="1536" height="5366">
+        <frame id="17085:178744" name="Wrapper" x="128" y="0" width="1280" height="5366">
+          <frame id="17085:178745" name="Light" x="16" y="16" width="1248" height="2659">
+            <frame id="17085:178970" name="Area Charts" x="224" y="128" width="800" height="2403">
+              <frame id="17085:178971" name="_Chart / Card" x="0" y="0" width="384" height="455">
+                <frame id="17085:178972" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:178973" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:178974" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:178975" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:178976" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:178977" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156956" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:178979" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405689" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405690" name="Area Chart" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405691" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:178981" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:178982" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:178983" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:178984" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:178985" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190207" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:178987" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:178988" name="_Chart / Card" x="416" y="0" width="384" height="455">
+                <frame id="17085:178989" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:178990" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:178991" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:178992" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:178993" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:178994" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156957" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:178996" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405551" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405552" name="Area Chart - Linear" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405553" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:178998" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:178999" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179000" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179001" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179002" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190208" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179004" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179005" name="_Chart / Card" x="0" y="487" width="384" height="455">
+                <frame id="17085:179006" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179007" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179008" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179009" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179010" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179011" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156958" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179013" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405671" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405672" name="Area Chart - Step" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405673" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179015" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179016" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179017" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179018" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179019" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190209" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179021" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179022" name="_Chart / Card" x="416" y="487" width="384" height="455">
+                <frame id="17085:179023" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179024" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179025" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179026" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179027" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179028" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156959" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179030" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405701" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405702" name="Area Chart - Stacked" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405703" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179032" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179033" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179034" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179035" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179036" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190210" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179038" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179039" name="_Chart / Card" x="0" y="974" width="384" height="455">
+                <frame id="17085:179040" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179041" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179042" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179043" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179044" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179045" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156960" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179047" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405629" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405630" name="Area Chart - Stacked Expanded" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405631" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179049" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179050" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179051" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179052" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179053" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190211" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179055" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179056" name="_Chart / Card" x="416" y="974" width="384" height="455">
+                <frame id="17085:179057" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179058" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179059" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179060" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179061" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179062" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156961" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179064" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405662" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405663" name="Area Chart - Legend" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405664" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179066" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179067" name="Chart / Area Chart" x="0" y="0" width="336" height="235" />
+                  </frame>
+                  <frame id="17085:179068" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179069" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179070" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190212" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179072" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179073" name="_Chart / Card" x="0" y="1461" width="384" height="455">
+                <frame id="17085:179074" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179075" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179076" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179077" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179078" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179079" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156962" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179081" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405698" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405699" name="Area Chart - Icons" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405700" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179083" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179084" name="Chart / Area Chart" x="0" y="0" width="336" height="235" />
+                  </frame>
+                  <frame id="17085:179085" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179086" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179087" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190213" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179089" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179090" name="_Chart / Card" x="416" y="1461" width="384" height="455">
+                <frame id="17085:179091" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179092" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179093" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179094" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179095" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179096" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156963" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179098" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405584" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405585" name="Area Chart - Gradient" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405586" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179100" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179101" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179102" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179103" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179104" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190214" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179106" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179107" name="_Chart / Card" x="0" y="1948" width="384" height="455">
+                <frame id="17085:179108" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179109" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179110" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179111" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179112" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179113" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156964" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179115" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405674" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405675" name="Area Chart - Axes" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405676" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179117" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179118" name="Chart / Area Chart" x="36" y="0" width="300" height="200" />
+                  </frame>
+                  <frame id="17085:179119" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179120" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179121" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190215" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179123" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <instance id="21097:99375" name="_Theme Icon" x="1216.26953125" y="16" width="16" height="16" />
+          </frame>
+          <frame id="17085:178753" name="Dark" x="16" y="2691" width="1248" height="2659">
+            <frame id="17085:179676" name="Area Charts" x="224" y="128" width="800" height="2403">
+              <frame id="17085:179677" name="_Chart / Card" x="0" y="0" width="384" height="455">
+                <frame id="17085:179678" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179679" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179680" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179681" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179682" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179683" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156965" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179685" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405635" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405636" name="Area Chart" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405637" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179687" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179688" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179689" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179690" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179691" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190216" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179693" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179694" name="_Chart / Card" x="416" y="0" width="384" height="455">
+                <frame id="17085:179695" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179696" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179697" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179698" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179699" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179700" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156966" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179702" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405716" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405717" name="Area Chart - Linear" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405718" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179704" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179705" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179706" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179707" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179708" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190217" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179710" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179711" name="_Chart / Card" x="0" y="487" width="384" height="455">
+                <frame id="17085:179712" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179713" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179714" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179715" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179716" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179717" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156967" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179719" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405614" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405615" name="Area Chart - Step" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405616" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179721" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179722" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179723" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179724" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179725" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190218" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179727" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179728" name="_Chart / Card" x="416" y="487" width="384" height="455">
+                <frame id="17085:179729" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179730" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179731" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179732" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179733" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179734" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156968" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179736" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405668" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405669" name="Area Chart - Stacked" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405670" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179738" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179739" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179740" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179741" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179742" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190219" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179744" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179745" name="_Chart / Card" x="0" y="974" width="384" height="455">
+                <frame id="17085:179746" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179747" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179748" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179749" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179750" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179751" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156969" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179753" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405695" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405696" name="Area Chart - Stacked Expanded" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405697" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179755" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179756" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179757" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179758" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179759" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190220" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179761" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179762" name="_Chart / Card" x="416" y="974" width="384" height="455">
+                <frame id="17085:179763" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179764" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179765" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179766" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179767" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179768" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156970" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179770" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405641" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405642" name="Area Chart - Legend" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405643" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179772" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179773" name="Chart / Area Chart" x="0" y="0" width="336" height="235" />
+                  </frame>
+                  <frame id="17085:179774" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179775" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179776" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190221" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179778" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179779" name="_Chart / Card" x="0" y="1461" width="384" height="455">
+                <frame id="17085:179780" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179781" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179782" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179783" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179784" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179785" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156971" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179787" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405665" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405666" name="Area Chart - Icons" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405667" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179789" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179790" name="Chart / Area Chart" x="0" y="0" width="336" height="235" />
+                  </frame>
+                  <frame id="17085:179791" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179792" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179793" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190222" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179795" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179796" name="_Chart / Card" x="416" y="1461" width="384" height="455">
+                <frame id="17085:179797" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179798" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179799" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179800" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179801" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179802" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156972" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179804" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405527" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405528" name="Area Chart - Gradient" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405529" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179806" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179807" name="Chart / Area Chart" x="0" y="0" width="336" height="200" />
+                  </frame>
+                  <frame id="17085:179808" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179809" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179810" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190223" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179812" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="17085:179813" name="_Chart / Card" x="0" y="1948" width="384" height="455">
+                <frame id="17085:179814" name="Header Wrapper" x="0" y="0" width="384" height="44">
+                  <frame id="17085:179815" name="Text Wrapper" x="12" y="12" width="263" height="20">
+                    <instance id="17085:179816" name="IconPlaceholder" x="0" y="2" width="16" height="16" />
+                    <text id="17085:179817" name="Chart" x="22" y="0" width="241" height="20" />
+                  </frame>
+                  <frame id="17085:179818" name="Docs Link" x="275" y="10" width="97" height="24">
+                    <text id="17085:179819" name="View docs" x="0" y="0" width="77" height="24" />
+                    <instance id="21095:156973" name="IconPlaceholder" x="81" y="4" width="16" height="16" />
+                  </frame>
+                </frame>
+                <frame id="17085:179821" name="Content Wrapper" x="0" y="44" width="384" height="411">
+                  <frame id="17848:405638" name="Card / Header" x="24" y="24" width="336" height="42">
+                    <text id="17848:405639" name="Area Chart - Axes" x="0" y="0" width="336" height="16" />
+                    <text id="17848:405640" name="Showing total visitors for the last 6 months" x="0" y="22" width="336" height="20" />
+                  </frame>
+                  <frame id="17085:179823" name="Chart Wrapper" x="24" y="90" width="336" height="235">
+                    <instance id="17085:179824" name="Chart / Area Chart" x="36" y="0" width="300" height="200" />
+                  </frame>
+                  <frame id="17085:179825" name="Card Footer" x="24" y="349" width="336" height="38">
+                    <frame id="17085:179826" name="Text + Icon" x="0" y="0" width="336" height="16">
+                      <text id="17085:179827" name="Trending up by 5.2% this month" x="0" y="1" width="208" height="14" />
+                      <instance id="21095:190224" name="IconPlaceholder" x="216" y="0" width="16" height="16" />
+                    </frame>
+                    <text id="17085:179829" name="January - June 2024" x="0" y="24" width="336" height="14" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <instance id="21097:99374" name="_Theme Icon" x="1216.26953125" y="16" width="16" height="16" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="17085:178761" name="Footer" x="0" y="5834" width="1536" height="124">
+      <frame id="17085:178762" name="Description" x="0" y="64" width="1536" height="60">
+        <frame id="17085:178763" name="Wrapper" x="128" y="0" width="1280" height="60">
+          <text id="17085:178764" name="© 2026 shadcndesign.com" x="16" y="16" width="225" height="28" />
+          <frame id="17085:178765" name="Wrapper" x="1108" y="16" width="156" height="28">
+            <text id="17085:178766" name="Docs" x="0" y="0" width="43" height="28" />
+            <text id="17085:178767" name="Licensing" x="75" y="0" width="81" height="28" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <rounded-rectangle id="17085:178768" name="Container Line" x="128" y="0" width="1280" height="6086" />
+</frame>

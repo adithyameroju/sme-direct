@@ -1,10 +1,10 @@
 import { motion as Motion, useReducedMotion } from 'framer-motion'
 import { useTheme } from '../../context/ThemeContext.jsx'
-import { headerControlH } from '../../lib/dashboardUi.js'
+import { headerControlCompact } from '../../lib/dashboardUi.js'
 
-const TRACK_W = 64
-const KNOB = 32
-const PAD = 4
+const TRACK_W = 52
+const KNOB = 26
+const PAD = 3
 const KNOB_TRAVEL = TRACK_W - PAD * 2 - KNOB
 
 function SunRay({ deg, len = 5 }) {
@@ -35,7 +35,7 @@ export function ThemeTogglePill() {
       onClick={toggle}
       title={effectiveDark ? 'Switch to light theme' : 'Switch to dark theme'}
       aria-label={effectiveDark ? 'Switch to light theme' : 'Switch to dark theme'}
-      className={`relative ${headerControlH} shrink-0 cursor-pointer overflow-hidden rounded-full border-0 p-0 outline-none focus-visible:ring-2 focus-visible:ring-teal-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-slate-950`}
+      className={`relative ${headerControlCompact} shrink-0 cursor-pointer overflow-hidden rounded-full border-0 p-0 outline-none focus-visible:ring-2 focus-visible:ring-teal-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-slate-950`}
       style={{ width: TRACK_W }}
     >
       {/* Light sky */}
@@ -54,12 +54,12 @@ export function ThemeTogglePill() {
 
       {/* Sun glow rings (light) */}
       <span
-        className="pointer-events-none absolute left-2 top-1/2 h-10 w-10 -translate-y-1/2 rounded-full border border-white/25 transition-opacity duration-500"
+        className="pointer-events-none absolute left-1.5 top-1/2 h-7 w-7 -translate-y-1/2 rounded-full border border-white/25 transition-opacity duration-500"
         style={{ opacity: effectiveDark ? 0 : 0.35 }}
         aria-hidden
       />
       <span
-        className="pointer-events-none absolute left-2.5 top-1/2 h-8 w-8 -translate-y-1/2 rounded-full border border-white/20 transition-opacity duration-500"
+        className="pointer-events-none absolute left-2 top-1/2 h-6 w-6 -translate-y-1/2 rounded-full border border-white/20 transition-opacity duration-500"
         style={{ opacity: effectiveDark ? 0 : 0.45 }}
         aria-hidden
       />
@@ -90,14 +90,14 @@ export function ThemeTogglePill() {
 
       {/* Moon glow (dark) */}
       <span
-        className="pointer-events-none absolute right-2 top-1/2 h-9 w-9 -translate-y-1/2 rounded-full border border-white/10 transition-opacity duration-500"
+        className="pointer-events-none absolute right-1.5 top-1/2 h-7 w-7 -translate-y-1/2 rounded-full border border-white/10 transition-opacity duration-500"
         style={{ opacity: effectiveDark ? 0.25 : 0 }}
         aria-hidden
       />
 
       {/* Sliding knob */}
       <Motion.span
-        className="absolute top-1/2 z-[1] flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full"
+        className="absolute top-1/2 z-[1] flex h-[26px] w-[26px] -translate-y-1/2 items-center justify-center rounded-full"
         initial={false}
         animate={{ x: effectiveDark ? KNOB_TRAVEL : 0 }}
         transition={
@@ -118,7 +118,7 @@ export function ThemeTogglePill() {
               <SunRay key={deg} deg={deg} />
             ))}
           </span>
-          <span className="absolute inset-[5px] z-[1] rounded-full bg-[#f9d71c]" />
+          <span className="absolute inset-[4px] z-[1] rounded-full bg-[#f9d71c]" />
         </span>
         {/* Moon */}
         <span

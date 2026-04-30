@@ -3,7 +3,7 @@ import { useSheetDashboard } from '../../context/SheetDashboardContext.jsx'
 import { PageTransition } from '../../components/dashboard/PageTransition.jsx'
 import { GlassCard } from '../../components/dashboard/GlassCard.jsx'
 import { rowsToCsv, downloadCsv } from '../../lib/csvExport.js'
-import { sq } from '../../lib/dashboardUi.js'
+import { pageSubtitleClass, pageTitleClass, sq } from '../../lib/dashboardUi.js'
 
 export default function ReportsPage() {
   const { headers, rows, payload } = useSheetDashboard()
@@ -23,10 +23,8 @@ export default function ReportsPage() {
     <PageTransition>
       <div className="space-y-8 print:max-w-none">
         <div className="print:hidden">
-          <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-            Reports & sharing
-          </h1>
-          <p className="mt-1 text-slate-600 dark:text-slate-400 text-sm max-w-2xl">
+          <h1 className={pageTitleClass}>Reports & sharing</h1>
+          <p className={pageSubtitleClass}>
             Export raw data for Excel, or print a clean summary for meetings. Scheduled email reports
             can plug into the same CSV from a future server job.
           </p>

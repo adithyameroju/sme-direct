@@ -3,7 +3,7 @@ import { useSheetDashboard } from '../../context/SheetDashboardContext.jsx'
 import { PageTransition } from '../../components/dashboard/PageTransition.jsx'
 import { GlassCard } from '../../components/dashboard/GlassCard.jsx'
 import { evaluateSheetAlerts } from '../../lib/sheetAlerts.js'
-import { sq } from '../../lib/dashboardUi.js'
+import { dashboardOutlineBtnClass, pageSubtitleClass, pageTitleClass, sq } from '../../lib/dashboardUi.js'
 
 export default function AlertsPage() {
   const { headers, rows, notifications, clearNotifications, markAllNotificationsRead } =
@@ -15,10 +15,8 @@ export default function AlertsPage() {
       <div className="space-y-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-              Alerts & signals
-            </h1>
-            <p className="mt-1 text-slate-600 dark:text-slate-400 text-sm max-w-2xl">
+            <h1 className={pageTitleClass}>Alerts & signals</h1>
+            <p className={pageSubtitleClass}>
               Rule-based highlights from your current sheet snapshot. In-app feed also mirrors new
               findings in the bell menu.
             </p>
@@ -27,7 +25,7 @@ export default function AlertsPage() {
             <button
               type="button"
               onClick={markAllNotificationsRead}
-              className={`border border-slate-200 dark:border-slate-600 px-3 py-2 text-sm font-medium text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 ${sq.md}`}
+              className={dashboardOutlineBtnClass}
             >
               Mark feed read
             </button>

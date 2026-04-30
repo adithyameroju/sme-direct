@@ -1,5 +1,5 @@
 import { Outlet } from 'react-router-dom'
-import { SheetDashboardProvider, useSheetDashboard } from '../context/SheetDashboardContext.jsx'
+import { useSheetDashboard } from '../context/SheetDashboardContext.jsx'
 import { DashboardChromeProvider } from '../context/DashboardChromeContext.jsx'
 import { SidebarNav } from '../components/dashboard/SidebarNav.jsx'
 import { TopBar } from '../components/dashboard/TopBar.jsx'
@@ -36,7 +36,7 @@ function DashboardChrome() {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_120%_80%_at_50%_-40%,rgba(20,184,166,0.1),transparent_55%)] dark:bg-[radial-gradient(ellipse_120%_80%_at_50%_-40%,rgba(45,212,191,0.11),transparent_50%)]" />
         </div>
         <TopBar />
-        <div className="relative flex-1 overflow-auto">
+        <div className="relative flex-1 overflow-auto pb-20 max-lg:pb-[calc(5.25rem+env(safe-area-inset-bottom,0px))] lg:pb-0">
           <Outlet />
         </div>
       </div>
@@ -46,9 +46,5 @@ function DashboardChrome() {
 }
 
 export default function DashboardLayout() {
-  return (
-    <SheetDashboardProvider>
-      <DashboardChrome />
-    </SheetDashboardProvider>
-  )
+  return <DashboardChrome />
 }

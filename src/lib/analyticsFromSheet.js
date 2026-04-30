@@ -62,6 +62,8 @@ export function computeSheetAnalytics(headers, rows) {
   const productCounts = new Map()
   let renewalFresh = { renewal: 0, fresh: 0, other: 0 }
   const monthBuckets = new Map()
+  /** Per calendar month: renewal vs other dated rows (for stacked area — Figma-style chart) */
+  const monthRenewalSplit = new Map()
 
   for (const row of rows) {
     if (gwpCol) {
@@ -94,6 +96,16 @@ export function computeSheetAnalytics(headers, rows) {
       if (d && !Number.isNaN(d.getTime())) {
         const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`
         monthBuckets.set(key, (monthBuckets.get(key) || 0) + 1)
+
+        if (!monthRenewalSplit.has(key)) monthRenewalSplit.set(key, { renewal: 0, intake: 0 })
+        const split = monthRenewalSplit.get(key)
+        if (renewalCol) {
+          const v = norm(row[renewalCol])
+          if (v.includes('renew')) split.renewal += 1
+          else split.intake += 1
+        } else {
+          split.intake += 1
+        }
       }
     }
   }
@@ -120,6 +132,11 @@ export function computeSheetAnalytics(headers, rows) {
     .sort(([a], [b]) => a.localeCompare(b))
     .slice(-12)
     .map(([month, count]) => ({ month, policies: count }))
+
+  const trendChartRenewalStack = [...monthRenewalSplit.entries()]
+    .sort(([a], [b]) => a.localeCompare(b))
+    .slice(-12)
+    .map(([month, { renewal, intake }]) => ({ month, renewal, intake }))
 
   /** Average UW LR % by month when date + LR columns exist */
   const lrByMonth = new Map()
@@ -169,6 +186,7 @@ export function computeSheetAnalytics(headers, rows) {
     partnerGwpChart,
     productChart,
     trendChart,
+    trendChartRenewalStack,
     lrTrendChart,
     renewalFresh,
     portalOnboarded,

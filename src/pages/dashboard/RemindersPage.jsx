@@ -9,7 +9,7 @@ import {
 import { upcomingFromSheet } from '../../lib/analyticsFromSheet.js'
 import { useSheetDashboard } from '../../context/SheetDashboardContext.jsx'
 import { GlassCard } from '../../components/dashboard/GlassCard.jsx'
-import { sq } from '../../lib/dashboardUi.js'
+import { pageSubtitleClass, pageTitleClass, sq } from '../../lib/dashboardUi.js'
 
 export default function RemindersPage() {
   const { headers, rows } = useSheetDashboard()
@@ -52,10 +52,8 @@ export default function RemindersPage() {
     <PageTransition>
       <div className="space-y-8">
         <div>
-          <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-            Reminders & meetings
-          </h1>
-          <p className="mt-1 text-slate-600 dark:text-slate-400 text-sm max-w-2xl">
+          <h1 className={pageTitleClass}>Reminders & meetings</h1>
+          <p className={pageSubtitleClass}>
             Personal reminders stay on this device. Upcoming dates are also read from your sheet when
             a date / RSD column is present.
           </p>

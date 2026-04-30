@@ -11,7 +11,7 @@ import {
 } from 'lucide-react'
 import { useTheme } from '../../context/ThemeContext.jsx'
 import { sheetFetch } from '../../lib/sheetApi'
-import { headerControlH, sq } from '../../lib/dashboardUi.js'
+import { headerControlCompact, sq } from '../../lib/dashboardUi.js'
 
 export function ProfileMenu({ username = 'User' }) {
   const [open, setOpen] = useState(false)
@@ -33,6 +33,7 @@ export function ProfileMenu({ username = 'User' }) {
     } catch {
       /* ignore */
     }
+    window.dispatchEvent(new Event('sme:session-changed'))
     navigate('/sheet-live/login', { replace: true })
   }
 
@@ -45,19 +46,19 @@ export function ProfileMenu({ username = 'User' }) {
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className={`flex ${headerControlH} items-center gap-2 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 px-2 pr-2 hover:border-teal-300 dark:hover:border-teal-600 transition-colors ${sq.md}`}
+        className={`flex ${headerControlCompact} items-center gap-1.5 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 px-1.5 pr-1.5 hover:border-teal-300 dark:hover:border-teal-600 transition-colors ${sq.md}`}
         aria-expanded={open}
         aria-haspopup="menu"
       >
         <span
-          className={`flex h-8 w-8 shrink-0 items-center justify-center bg-gradient-to-br from-teal-500 to-teal-700 text-xs font-bold text-white ${sq.md}`}
+          className={`flex h-6 w-6 shrink-0 items-center justify-center bg-gradient-to-br from-teal-500 to-teal-700 text-[10px] font-bold text-white ${sq.md}`}
         >
           {initials}
         </span>
-        <span className="hidden sm:block max-w-[120px] truncate text-sm font-medium text-slate-800 dark:text-slate-100">
+        <span className="hidden sm:block max-w-[100px] truncate text-xs font-medium text-slate-800 dark:text-slate-100">
           {username}
         </span>
-        <ChevronDown className={`h-4 w-4 text-slate-500 transition-transform ${open ? 'rotate-180' : ''}`} />
+        <ChevronDown className={`h-3.5 w-3.5 text-slate-500 transition-transform ${open ? 'rotate-180' : ''}`} />
       </button>
 
       {open ? (

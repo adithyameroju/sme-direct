@@ -1,10 +1,16 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import { Search, RefreshCw, Bell } from 'lucide-react'
 import { ProfileMenu } from './ProfileMenu.jsx'
 import { useSheetDashboard } from '../../context/SheetDashboardContext.jsx'
 import { useTheme } from '../../context/ThemeContext.jsx'
-import { useDashboardChrome } from '../../context/DashboardChromeContext.jsx'
-import { canvasPad, dashboardHeaderRowMin, headerControlH, sq } from '../../lib/dashboardUi.js'
+import {
+  canvasPad,
+  dashboardHeaderRowMin,
+  headerBrandLogoH,
+  headerControlCompact,
+  sq,
+} from '../../lib/dashboardUi.js'
 import { ThemeTogglePill } from './ThemeTogglePill.jsx'
 import ackoForBusinessLogoUrl from '../../assets/acko-for-business-logo.png?url'
 import ackoForBusinessLogoWhiteUrl from '../../assets/acko-for-business-logo-white.png?url'
@@ -23,17 +29,14 @@ export function TopBar() {
     markAllNotificationsRead,
   } = useSheetDashboard()
 
-  const { setMobileDrawerOpen } = useDashboardChrome()
   const { effectiveDark } = useTheme()
   const brandLogoSrc = effectiveDark ? ackoForBusinessLogoWhiteUrl : ackoForBusinessLogoUrl
+  const { pathname } = useLocation()
+  const searchOnDataGrid = pathname.includes('/sheet-live/data')
 
-  function onLogoClick() {
-    if (typeof window !== 'undefined' && window.innerWidth < 1024) {
-      setMobileDrawerOpen(true)
-    }
-  }
   const [notifOpen, setNotifOpen] = useState(false)
   const notifRef = useRef(null)
+  const notifButtonRef = useRef(null)
   const searchRef = useRef(null)
   const unread = notifications.filter((n) => !n.read).length
 
@@ -61,37 +64,45 @@ export function TopBar() {
     return () => document.removeEventListener('mousedown', onDoc)
   }, [])
 
-  const iconBtn = `inline-flex ${headerControlH} min-w-10 shrink-0 items-center justify-center border border-slate-200 dark:border-slate-700 p-0 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors ${sq.md}`
+  useEffect(() => {
+    if (!notifOpen) return undefined
+    function onKey(e) {
+      if (e.key !== 'Escape') return
+      setNotifOpen(false)
+      notifButtonRef.current?.focus()
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [notifOpen])
+
+  const iconBtn = `inline-flex ${headerControlCompact} min-w-8 shrink-0 items-center justify-center border border-slate-200 dark:border-slate-700 p-0 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors ${sq.md}`
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 dark:border-white/[0.06] bg-white dark:bg-white/[0.06] dark:backdrop-blur-xl print:relative print:border-b-slate-300">
       <div
         className={`flex flex-wrap items-center gap-2 sm:gap-3 py-3 lg:flex-nowrap lg:items-center ${dashboardHeaderRowMin} ${canvasPad}`}
       >
-        <div className={`flex min-w-0 shrink-0 items-center gap-2 sm:gap-3 ${headerControlH}`}>
-          <button
-            type="button"
-            onClick={onLogoClick}
-            className={`flex ${headerControlH} shrink-0 items-center justify-center border-0 bg-transparent p-0 shadow-none outline-none ring-0 hover:opacity-90 active:scale-[0.98] transition-[opacity,transform] max-w-[min(160px,36vw)] sm:max-w-[200px] focus-visible:ring-2 focus-visible:ring-teal-500/40 focus-visible:ring-offset-0 rounded-none`}
-            aria-label="ACKO for Business"
+        <div className="flex min-w-0 shrink-0 items-center gap-2 sm:gap-3 self-center">
+          <Link
+            to="/sheet-live/overview"
+            className={`flex ${headerBrandLogoH} shrink-0 items-center justify-center border-0 bg-transparent p-0 shadow-none outline-none ring-0 hover:opacity-90 active:scale-[0.98] transition-[opacity,transform] max-w-[min(140px,34vw)] sm:max-w-[176px] focus-visible:ring-2 focus-visible:ring-teal-500/40 focus-visible:ring-offset-0 rounded-none`}
+            aria-label="ACKO for Business — Overview"
             title="ACKO for Business"
           >
             <img
               key={brandLogoSrc}
               src={brandLogoSrc}
-              alt="ACKO for Business"
-              className="h-10 w-auto max-h-10 max-w-full object-contain object-left pointer-events-none select-none bg-transparent block"
-              width={220}
-              height={40}
+              alt=""
+              className="h-8 w-auto max-h-8 max-w-full object-contain object-left pointer-events-none select-none bg-transparent block"
+              width={176}
+              height={32}
               decoding="async"
               draggable={false}
             />
-          </button>
+          </Link>
         </div>
 
-        <div
-          className={`flex min-w-0 shrink-0 flex-col justify-center gap-0.5 pr-1 sm:pr-2 ${headerControlH}`}
-        >
+        <div className="flex min-w-0 shrink-0 flex-col justify-center gap-0.5 py-1 pr-1 sm:pr-2">
           <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-teal-700 dark:text-teal-300 leading-tight">
             SME Direct
           </p>
@@ -102,14 +113,23 @@ export function TopBar() {
 
         <div className="order-3 flex w-full basis-full flex-1 justify-center px-0 min-[520px]:px-2 lg:order-none lg:min-w-0 lg:flex-1">
           <div className="relative w-full max-w-md">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
             <input
               ref={searchRef}
               type="search"
-              placeholder="Search all columns… (press /)"
+              placeholder={
+                searchOnDataGrid
+                  ? 'Search all columns… (press /)'
+                  : 'Search sheet rows — use Data grid tab to filter… (press /)'
+              }
+              title={
+                searchOnDataGrid
+                  ? 'Filters rows on this page'
+                  : 'Query is applied on the Data grid page; press / to focus from anywhere'
+              }
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className={`${headerControlH} w-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950/60 py-0 pl-10 pr-14 text-sm leading-none text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:ring-2 focus:ring-teal-500/35 focus:border-teal-600/70 dark:focus:border-teal-500/60 transition-colors ${sq.md}`}
+              className={`${headerControlCompact} w-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950/60 py-0 pl-9 pr-12 text-xs leading-none text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:ring-2 focus:ring-teal-500/35 focus:border-teal-600/70 dark:focus:border-teal-500/60 transition-colors ${sq.md}`}
               aria-label="Global search"
             />
             <kbd
@@ -120,9 +140,9 @@ export function TopBar() {
           </div>
         </div>
 
-        <div className={`flex shrink-0 items-center gap-2 lg:ml-auto ${headerControlH}`}>
+        <div className={`flex shrink-0 items-center gap-1.5 lg:ml-auto ${headerControlCompact}`}>
           {payload?.updatedAt ? (
-            <span className="hidden md:inline text-xs text-slate-500 dark:text-slate-400 tabular-nums">
+            <span className="hidden md:inline text-[10px] text-slate-500 dark:text-slate-400 tabular-nums">
               {stale ? 'Cached · ' : ''}
               {new Date(payload.updatedAt).toLocaleTimeString()}
             </span>
@@ -134,23 +154,25 @@ export function TopBar() {
             type="button"
             onClick={() => loadSheet(true)}
             disabled={refreshing || !username}
-            className={`inline-flex ${headerControlH} items-center gap-2 bg-teal-600 px-4 text-sm font-semibold text-white hover:bg-teal-500 disabled:opacity-50 active:scale-[0.98] transition-colors ${sq.md}`}
+            className={`inline-flex ${headerControlCompact} items-center gap-1.5 bg-teal-600 px-3 text-xs font-semibold text-white hover:bg-teal-500 disabled:opacity-50 active:scale-[0.98] transition-colors ${sq.md}`}
           >
-            <RefreshCw className={`h-4 w-4 shrink-0 ${refreshing ? 'animate-spin' : ''}`} />
+            <RefreshCw className={`h-3.5 w-3.5 shrink-0 ${refreshing ? 'animate-spin' : ''}`} />
             <span className="hidden sm:inline">Sync</span>
           </button>
 
           <div className="relative" ref={notifRef}>
             <button
+              ref={notifButtonRef}
               type="button"
               onClick={() => setNotifOpen((o) => !o)}
               className={`relative ${iconBtn}`}
               aria-label="Notifications"
+              aria-expanded={notifOpen}
             >
-              <Bell className="h-5 w-5 shrink-0" />
+              <Bell className="h-4 w-4 shrink-0" />
               {unread > 0 ? (
                 <span
-                  className={`absolute -top-0.5 -right-0.5 flex h-5 min-w-5 items-center justify-center bg-rose-500 px-1 text-[10px] font-bold text-white ${sq.pill}`}
+                  className={`absolute -top-0.5 -right-0.5 flex h-4 min-w-4 items-center justify-center bg-rose-500 px-0.5 text-[9px] font-bold text-white ${sq.pill}`}
                 >
                   {unread > 9 ? '9+' : unread}
                 </span>
@@ -198,6 +220,7 @@ export function TopBar() {
           <ProfileMenu username={username} />
         </div>
       </div>
+
     </header>
   )
 }

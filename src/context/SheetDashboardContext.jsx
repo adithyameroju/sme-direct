@@ -120,6 +120,17 @@ export function SheetDashboardProvider({ children }) {
   }, [navigate])
 
   useEffect(() => {
+    const EVENT = 'sme:session-changed'
+    function syncSession() {
+      sheetFetch('/api/auth/me')
+        .then((data) => setUsername(data.username))
+        .catch(() => setUsername(null))
+    }
+    window.addEventListener(EVENT, syncSession)
+    return () => window.removeEventListener(EVENT, syncSession)
+  }, [])
+
+  useEffect(() => {
     if (!authChecked || !username) return undefined
     loadSheet(false)
     const id = setInterval(() => loadSheet(false), POLL_MS)

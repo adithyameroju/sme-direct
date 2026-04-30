@@ -1,5 +1,6 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
 import { ThemeProvider } from './context/ThemeContext.jsx'
+import { ProjectAssistant } from './components/assistant/ProjectAssistant.jsx'
 import SheetLiveLogin from './pages/SheetLiveLogin'
 import DashboardLayout from './layout/DashboardLayout'
 import OverviewPage from './pages/dashboard/OverviewPage'
@@ -12,6 +13,7 @@ import RemindersPage from './pages/dashboard/RemindersPage'
 export default function App() {
   return (
     <ThemeProvider>
+      <ProjectAssistant />
       <Routes>
         <Route path="/" element={<Navigate to="/sheet-live/overview" replace />} />
         <Route path="/sheet-live/login" element={<SheetLiveLogin />} />
